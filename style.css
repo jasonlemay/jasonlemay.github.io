@@ -52,10 +52,10 @@ header {
 h1 {
   font-family: 'Space Mono', monospace;
   font-weight: 400;
-  font-size: clamp(2.4rem, 8vw, 6rem);
+  font-size: clamp(2.4rem, 8vw, 4rem);
   letter-spacing: 0;
   color: #ffffff;
-  text-shadow: rgba(0, 0, 0, 0.2) 2px 2px 2px;
+  text-shadow: rgba(0, 0, 0, 0.2) 2px 2px 4px;
   line-height: 1.1;
   margin-bottom: 1.25rem;
 }
